@@ -5,6 +5,8 @@ description: Průběžně doplňuje český slovník pojmů Data-Qwik při anal�
 
 # Slovník pojmů Data-Qwik
 
+Pokud uživatel požádá o první naplnění slovníku nebo pokračování v přerušeném prvním průchodu, použij [postup prvního naplnění](../../../dokumentace/analyza/prvni-naplneni-slovniku.md). U běžné analýzy doplň jen hesla související s aktuální úlohou.
+
 Udržuj jeden [český slovník](../../../dokumentace/analyza/slovnik-data-qwik.md). Pracuj s objekty ze zadání a s podklady, které právě analyzuješ. Při samostatném spuštění bez zadání začni vybraným objektem v editoru nebo rozpracovaným tématem chatu. Chybí-li obojí, vyžádej si název pole nebo cestu k souboru. Pro orientaci v technologii máš [místní příručku k Profile](../../../dokumentace/analyza/podklady/profile-a-data-qwik.md).
 
 ## Jak zjistit význam

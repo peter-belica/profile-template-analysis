@@ -8,6 +8,8 @@ FIS (Fidelity National Information Services) popisuje Profile jako bankovní sys
 
 ## Proč hledat definici a použití na různých místech
 
+Data-Qwik je vývojové prostředí, v němž Profile definuje svůj logický datový model nad uloženými daty. Model popisuje tabulky, pole a jejich vazby. Data-Qwik nad nimi pracuje i s aplikačními pravidly. Při prvním naplnění [českého slovníku](../prvni-naplneni-slovniku.md) proto postupuj od definice pole k příkladům jeho použití. Definice říká, jaký údaj pole představuje. Sestava ukazuje, co se zobrazí, a procedura může doložit, jak hodnota vzniká nebo kdy se mění. [Sanchez, výroční zpráva za rok 2001, část Application Product Overview](https://www.sec.gov/Archives/edgar/data/1022926/000091205702012156/a2074134z10-k.htm)
+
 Původní výrobce Sanchez popsal Data-Qwik jako nástroje pro správu datového slovníku i definic obrazovek, sestav, procedur a databázových spouštěčů. Jde o metadata, tedy údaje popisující strukturu a chování aplikace. V další výroční zprávě výrobce zmiňuje také generování sestav a kontrolu přípustných hodnot a vazeb mezi záznamy. Už samotné rozdělení těchto definic vysvětluje, proč popisek vytištěný v sestavě může být méně přesný než definice pole. Jde o historické popisy produktu z let 2000 a 2001. [Sanchez, výroční zpráva za rok 2000, část Technical Benefits](https://www.sec.gov/Archives/edgar/data/1022926/000091205701506276/a2043608z10-k.txt) · [Sanchez, výroční zpráva za rok 2001, popis aplikační vrstvy](https://www.sec.gov/Archives/edgar/data/1022926/000091205702012156/a2074134z10-k.htm)
 
 | Otázka při čtení exportu | Kde začít v místním projektu, je-li složka dostupná | Jaký důkaz hledat |
