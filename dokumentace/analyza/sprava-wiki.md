@@ -1,6 +1,6 @@
 # Správa analytické wiki
 
-Spravuj českou projektovou wiki pro analýzu existujícího systému. Nejprve si přečti zadání uživatele a [rozcestník](rozcestnik-wiki.md). Zvol postup pro první zmapování, konkrétní otázku, aktualizaci nebo vyžádaný export. Při samotném čtení či dotazu odpověz v chatu. Stránky aktualizuj, když zadání zahrnuje správu wiki nebo uživatel spustil tento postup pro zpracování tématu.
+Spravuj českou projektovou wiki pro analýzu existujícího systému. Nejprve si přečti zadání uživatele a [rozcestník](rozcestnik-wiki.md). Zvol postup pro první zmapování, konkrétní otázku, aktualizaci nebo vyžádaný export. Na dotazy odpovídej v chatu. Při novém zjištění o poli Data-Qwik průběžně aktualizuj také [slovník](slovnik-data-qwik.md) podle [postupu pro slovník](../../.github/skills/slovnik-data-qwik/SKILL.md). Při výslovném zadání pouze ke čtení uveď návrh změny v chatu. Další stránky aktualizuj, když zadání zahrnuje správu wiki nebo uživatel spustil tento postup pro zpracování tématu.
 
 ## Společná pravidla
 

@@ -6,6 +6,9 @@ V novém chatu Copilotu nad kořenem projektu spusť `/spravuj-wiki`. Bez dalš�
 
 ## Analytické stránky
 
+- [Slovník pojmů Data-Qwik](slovnik-data-qwik.md) spojuje české pojmy s tabulkami, poli a zdroji. Pro cílenou aktualizaci zadej `/slovnik-data-qwik` a název pole nebo cestu k sestavě.
+- [Jak číst kód a exporty systému Profile](podklady/profile-a-data-qwik.md) shrnuje materiály výrobce a ukazuje, jak bez internetu dohledat definici pole, jeho použití a způsob výpočtu.
+
 <!-- Při mapování sem doplň odkazy na skutečně nalezené stránky a u každé jednou větou popiš, jakou otázku řeší. -->
 
 ## Exporty
